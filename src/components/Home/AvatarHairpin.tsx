@@ -13,7 +13,7 @@ export const AvatarHairpin = () => {
           className="relative z-[5] block size-20 max-h-20 max-w-20 overflow-hidden rounded bg-white shadow-xl ring-1 ring-slate-900/5"
         >
           <img
-            src="/images/avatar.jpg"
+            src="./images/avatar.jpg"
             alt="avatar"
             className="size-20 object-cover grayscale dark:shadow-[inset_-5px_-18px_38px_22px_#000000]"
           />

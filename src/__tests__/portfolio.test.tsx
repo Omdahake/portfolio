@@ -109,7 +109,7 @@ describe('Portfolio Application', () => {
       expect(screen.getByRole('heading', { name: 'my work' })).toBeInTheDocument()
       expect(screen.getByRole('link', { name: /view resume/i })).toHaveAttribute(
         'href',
-        '/resume.pdf'
+        './resume.pdf'
       )
 
       expect(

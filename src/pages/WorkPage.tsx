@@ -9,7 +9,7 @@ export const WorkPage: React.FC = () => {
         <h1 className="text-3xl font-bold tracking-tight">my work</h1>
 
         <a
-          href="/resume.pdf"
+          href="./resume.pdf"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center justify-around gap-3 rounded-xl border-2 border-dashed border-black bg-white px-4 py-2 text-sm font-semibold text-black transition-all duration-300 hover:translate-x-[-4px] hover:translate-y-[-4px] hover:rounded-none hover:shadow-[4px_4px_0px_black] active:translate-x-0 active:translate-y-0 active:rounded-2xl active:shadow-none dark:border-white dark:bg-black dark:text-gray-400 dark:hover:shadow-[4px_4px_0px_white]"

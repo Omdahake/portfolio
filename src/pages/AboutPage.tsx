@@ -11,19 +11,19 @@ export const AboutPage: React.FC = () => {
       <div className="flex flex-wrap items-center justify-center gap-5 py-20 md:gap-20">
         <PolaroidPhoto
           altText="capture 1"
-          imageSrc="/images/photo1.jpg"
+          imageSrc="./images/photo1.jpg"
           rotation={-7}
           text="Lost in the Horizon"
         />
         <PolaroidPhoto
           altText="capture 2"
-          imageSrc="/images/photo2.jpg"
+          imageSrc="./images/photo2.jpg"
           rotation={5}
           text="Solitary Wanderer"
         />
         <PolaroidPhoto
           altText="capture 3"
-          imageSrc="/images/photo3.jpg"
+          imageSrc="./images/photo3.jpg"
           rotation={2}
           text="Peace"
         />

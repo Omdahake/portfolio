@@ -56,11 +56,11 @@ Personal portfolio website for **Om Dahake** (Backend Software Engineer & AWS Ce
 .
 ├── .github/workflows/deploy.yml   # GitHub Pages CI/CD deployment
 ├── public/
-│   ├── font/                      # Local display & Polaroid fonts
 │   ├── images/                    # Avatar, About photos, and project thumbnails
 │   └── resume.pdf                 # Resume PDF linked from /work
 ├── src/
 │   ├── __tests__/                 # Vitest + RTL component & routing tests
+│   ├── assets/font/               # Bundled local display & Polaroid fonts
 │   ├── components/                # UI, Nav, Layout, Home, Project, About, Shared
 │   ├── context/                   # RouterContext (SPA + hash fallback) & ThemeContext
 │   ├── lib/                       # Constants (navItems, topProjects), store, utils

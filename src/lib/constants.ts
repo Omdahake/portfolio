@@ -23,7 +23,7 @@ export interface Project {
 
 export const topProjects: Project[] = [
   {
-    imageSrc: '/images/project/Ai_code_reviwer.png',
+    imageSrc: './images/project/Ai_code_reviwer.png',
     title: 'AI Code Review & Generation',
     tags: [
       'Python',
@@ -47,7 +47,7 @@ export const topProjects: Project[] = [
     liveDemoHref: 'https://www.linkedin.com/in/om-dahake/',
   },
   {
-    imageSrc: '/images/project/custome filesystem.png',
+    imageSrc: './images/project/custome filesystem.png',
     title: 'Custom Virtual Filesystem in C',
     tags: ['C', 'FUSE', 'Linux', 'Bash', 'Makefile'],
     timeline: 'Nov 2025 – Dec 2025',
@@ -61,7 +61,7 @@ export const topProjects: Project[] = [
     liveDemoHref: 'https://www.linkedin.com/in/om-dahake/',
   },
   {
-    imageSrc: '/images/project/edulink_image.png',
+    imageSrc: './images/project/edulink_image.png',
     title: 'EduLink – Multi-Channel Education Message System',
     tags: [
       'Bash',
@@ -85,7 +85,7 @@ export const topProjects: Project[] = [
     liveDemoHref: 'https://www.linkedin.com/in/om-dahake/',
   },
   {
-    imageSrc: '/images/project/block_search_image.png',
+    imageSrc: './images/project/block_search_image.png',
     title: 'Block-Based Search Engine (Paging-Inspired Architecture)',
     tags: ['C', 'Make'],
     timeline: 'Feb 2025 – Mar 2025',
@@ -99,7 +99,7 @@ export const topProjects: Project[] = [
     liveDemoHref: 'https://www.linkedin.com/in/om-dahake/',
   },
   {
-    imageSrc: '/images/project/eglish_devnagiri_image.png',
+    imageSrc: './images/project/eglish_devnagiri_image.png',
     title: 'English–Devanagari Transliteration Engine',
     tags: ['Bash', 'Awk', 'Sed', 'FastCGI', 'Apache', 'HTML/CSS'],
     timeline: 'Dec 2024 – Jan 2025',

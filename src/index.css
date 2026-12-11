@@ -4,7 +4,7 @@
 
 @font-face {
   font-family: 'NeueMachina';
-  src: url('/font/NeueMachina-Regular.otf') format('opentype');
+  src: url('./assets/font/NeueMachina-Regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -12,7 +12,7 @@
 
 @font-face {
   font-family: 'NeueMachina';
-  src: url('/font/NeueMachina-Ultrabold.otf') format('opentype');
+  src: url('./assets/font/NeueMachina-Ultrabold.otf') format('opentype');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
@@ -20,7 +20,7 @@
 
 @font-face {
   font-family: 'CATHSGBR';
-  src: url('/font/CATHSGBR.ttf') format('truetype');
+  src: url('./assets/font/CATHSGBR.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
